@@ -1,0 +1,20 @@
+{
+  "name": "@opencampaigns/sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Core engine for OpenCampaigns JSON schema, Identity, Nostr and IPFS",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "nostr-tools": "^2.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "typescript": "^5.3.3",
+    "vitest": "^1.6.1"
+  }
+}
